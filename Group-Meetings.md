@@ -22,8 +22,9 @@ Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Pau
 * Complete SRS requirements
 ### Roadblocks
 ## Date 9-24-24
-Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
+Attendees: Aaron Morrison, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Sprint planning: Sprint 1
 ### Tasks
 ### Roadblocks
 ## Date 9-25-24
