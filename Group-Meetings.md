@@ -15,33 +15,65 @@ Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Pau
 ### Agenda
 * Plan to look over requirements again
 * Think of NF and F Requirements
-* Confirm Requirments
+* Confirm Requirements
 ### Tasks
 * Research different API's
 * Settle on a database
-* Complete SRS requirements
+* Complete SRS requirements and turn in
 ### Roadblocks
 ## Date 9-24-24
 Attendees: Aaron Morrison, Tawheed Mokammel, John Paul Arriola
 ### Agenda
 * Sprint planning: Sprint 1
+* Decided who is fulfilling what requirements
+* Communicated who will be collaborating with who on specific files
 ### Tasks
+* Configure project builds
+* Become familiar with git commands
 ### Roadblocks
+* Learning curve for git
+* New API learning curve
 ## Date 9-25-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Discuss what tasks will be completed for sprint 1
+* Make sure we are on track for completing sprint
+* Discuss problems with implementing requirements
+* Finish up UML Assignment 3 group work
 ### Tasks
+* Figure out how to make components cohesive
+* Turn in Assignment 3
 ### Roadblocks
+* API Key security
+* Mapbox API problems
+* Linux/Windows configuration problems
 ## Date 10-1-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Prepare for presentation 2
+* Clean up design of the map
 ### Tasks
+* JP: Add start/end/waypoints
+* Aaron: Add search
+* Nirjor: Add Trips
+* Jamal & Dylan: Login/ backend
 ### Roadblocks
+* API key security/ configuration
+* Linux/Windows configuration problems
 ## Date 10-2-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Need help from TA for configuration
+* Sprint retrospective for Sprint 1
+* Sprint planning for Sprint 2
 ### Tasks
+* JP: Add start/end/waypoints, route
+* Aaron: Figure out how to add waypoints
+* Nirjor: Weather API, weather widget, configuring adding trips
+* Dylan: Login, home, backend
+* Jamal: Login, backend, configuring adding trips
 ### Roadblocks
+* Setback from problems from Linux/Windows
 ## Date 10-8-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
