@@ -2,11 +2,28 @@
 ## FAILURE: Build failed with an exception.
 * What went wrong:
 * Could not determine the dependencies of task ':app:processDebugResources'.
-* > Could not resolve all dependencies for configuration ':app:debugRuntimeClasspath'.
-# Resolution:
+* Could not resolve all dependencies for configuration ':app:debugRuntimeClasspath'.
+## Resolution:
 * Reinstalled npm packages
 `npm uninstall @rnmapbox/maps
 npm install @rnmapbox/maps`
+## Failure: Git Repository Branch Sync Issue
+* What went wrong:
+* Current branch was way out of sync with the main branch, I needed to update my code
+## Resolution:
+* I used Git commands to rebase:
+`git checkout main
+git pull origin main
+git checkout <branch-name>
+git reset --hard origin/main`
+## ERROR: An API access token is required to use Mapbox GL. 
+* What went wrong:
+* The API key wasn't named correctly
+* Key was not stored correctly
+## Resolution:
+* Named the key correctly and stored it correctly:
+`mapboxgl.accessToken = process.env.REACT_APP_MAPBOX_ACCESS_KEY;
+REACT_APP_MAPBOX_ACCESS_KEY=...`
 ## Error: Fetching User Achievements
 ## Error: Validation Error
 
