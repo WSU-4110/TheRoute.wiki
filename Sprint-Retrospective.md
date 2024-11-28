@@ -7,3 +7,23 @@
  * Jamal Norman
  * Tawheed Mokammel
  * Aaron Morrison
+
+# Sprint 2
+## Retrospective:
+### During Sprint 2, we made significant strides toward the completion of our project. We were able to complete a large portion of our work during this sprint. The main features of our project, such as populating a travel route for the user, creating/deleting expenses, and logging in/out, were implemented. This sprint, we focused heavily on developing the front end of our project and integrating it with the backend.
+
+ * John Paul Ariolla
+ * Dylan Lewis
+ * Jamal Norman
+ * Tawheed Mokammel
+ * Aaron Morrison
+
+# Sprint 3
+## Retrospective:
+### During Sprint 3, we focused extensively on styling the frontend of our project. In addition, we implemented key features such as adding stops, creating achievements, incorporating weather data, developing a budget, and enabling users to save their trips. Our efforts were aimed at finalizing the project and preparing a polished product for our upcoming presentation.
+
+ * John Paul Ariolla
+ * Dylan Lewis
+ * Jamal Norman
+ * Tawheed Mokammel
+ * Aaron Morrison
