@@ -4,5 +4,5 @@ Welcome to the TheRoute!
 
 Scrum Meeting Minutes:
 
-Sprint Retrospecive:
+[Sprint Retrospecive](https://github.com/WSU-4110/TheRoute/wiki/Sprint-Retrospective):
 
