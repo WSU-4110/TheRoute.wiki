@@ -112,8 +112,16 @@ Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Pau
 ## Date 10-29-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Prepare for presentation today
+* Planning for sprint 3
 ### Tasks
+* Jamal: FR-02 Setting Up Trip, FR-08 Creating/Deleting Expenses
+* Aaron: FR-05 Creating New Stops
+* Dylan: FR-01 User Login, FR-08 Creating/Deleting Expenses
+* Tawheed: FR-03 Storing Trip Details
+* JP: FR-15 Navigation Directions
 ### Roadblocks
+* Finding out how to create multiple stops
 ## Date 11-12-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
