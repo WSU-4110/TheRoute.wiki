@@ -87,16 +87,26 @@ Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Pau
 ## Date 10-9-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Fix original Project Repository
+* Make sure everyone is able to get the project started up
 ### Tasks
+* Begin working on assigned tasks from last week's meeting
+* Try to get routes down on the map
 ### Roadblocks
 ## Date 10-15-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Conduct a Code review for new commits made 
 ### Tasks
+* Solve any Merge conflicts
+* Try to get Trip Details on its own separate page
+* Add in search bar for destinations 
 ### Roadblocks
+* Make sure we are all working on separate files, for less merge conflicts
 ## Date 10-16-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+
 ### Tasks
 ### Roadblocks
 ## Date 10-22-24
