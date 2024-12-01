@@ -169,8 +169,16 @@ Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Pau
 * JP: map.js
 * Jamal: ViewAchievements.js
 ### Roadblocks
+* Aaron's issues with git repository disappearing 
+
 ## Date 11-19-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Merge Branches
+* Prepare for presentation
 ### Tasks
+* Finish up the achievements page
+* work on styling/UI for add expenses and log in pages
 ### Roadblocks
+* log in button not showing up where it supposed to in the start page
+* issues with naming conventions in UserAchievements
