@@ -77,8 +77,13 @@ Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Pau
 ## Date 10-8-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Decide whether or not we continue this project as a mobile app
+* Ask TA how we can change this project to a web application
 ### Tasks
+* Create new Repository for the web application project
+* Assume same tasks for sprint 2
 ### Roadblocks
+* node modules was pushed and had issues with Mac and Windows
 ## Date 10-9-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
