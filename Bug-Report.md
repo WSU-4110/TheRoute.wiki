@@ -26,5 +26,11 @@ git reset --hard origin/main`
 REACT_APP_MAPBOX_ACCESS_KEY=...`
 ## Error: Fetching User Achievements
 ## Error: Validation Error
-## Error: Server Error
+## Error: Failed to load resource: the server responded with a status of 400 (Bad Request)
+* What went wrong:
+* Adding a trip in the setup.js resulted in an alert error in the try/catch block even though the post call went through.
+## Resolution:
+* The error was caused by the incorrect model and app being referenced in the signals.py file in UserAchievements.
+Achievement = apps.get_model('UserAchievements', 'Achievement')
+UserAchievement = apps.get_model('UserAchievements', 'UserAchievement')
 
