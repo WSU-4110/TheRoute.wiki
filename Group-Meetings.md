@@ -148,12 +148,26 @@ Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Pau
 ## Date 11-12-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Discuss potential API's for Weather
+* Automate trip details with Django
 ### Tasks
+* Look into getting OpenWeather API Key
+* Implement Navigation Bar
 ### Roadblocks
+* Learning Firebase and Django
 ## Date 11-13-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Discuss Assignment 3
+* What Testing Framework to use
+* What files or functions will each member be testing
 ### Tasks
+* Implementing OpenWeather API Key
+* Aaron: Sidebar.js
+* Tawheed: ViewTrip.js
+* Dylan: home.js & signup.js
+* JP: map.js
+* Jamal: ViewAchievements.js
 ### Roadblocks
 ## Date 11-19-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
