@@ -26,4 +26,5 @@ git reset --hard origin/main`
 REACT_APP_MAPBOX_ACCESS_KEY=...`
 ## Error: Fetching User Achievements
 ## Error: Validation Error
+## Error: Server Error
 
