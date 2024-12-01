@@ -33,4 +33,10 @@ REACT_APP_MAPBOX_ACCESS_KEY=...`
 * The error was caused by the incorrect model and app being referenced in the signals.py file in UserAchievements.
 Achievement = apps.get_model('UserAchievements', 'Achievement')
 UserAchievement = apps.get_model('UserAchievements', 'UserAchievement')
+## Error: 500 Internal Server
+* What went wrong:
+* POST and GET requests could not be performed.
+## Resolution:
+* The imports for the files in UserAchievements were referencing the wrong app so they were corrected.
+from UserAchievements.models import  Achievement, UserAchievement
 
