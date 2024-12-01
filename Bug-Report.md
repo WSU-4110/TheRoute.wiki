@@ -39,4 +39,9 @@ UserAchievement = apps.get_model('UserAchievements', 'UserAchievement')
 ## Resolution:
 * The imports for the files in UserAchievements were referencing the wrong app so they were corrected.
 from UserAchievements.models import  Achievement, UserAchievement
+## Authentication Error
+* What went wrong:
+* Logged in users could not create trips.
+## Resolution:
+* The code for the Setup.js file was modified to better handle storing and refreshing the tokens.
 
