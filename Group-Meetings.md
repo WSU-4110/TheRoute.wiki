@@ -106,19 +106,32 @@ Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Pau
 ## Date 10-16-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
-
+* Conduct code reviews
+* Solve Merge Conflicts
 ### Tasks
+* Update progress with requirements and ask for any help if needed
+* Continue working on requirements
 ### Roadblocks
 ## Date 10-22-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Test User authentication
+* Test adding / deleting user expenses
 ### Tasks
+* Implement Mapbox search engine 
+* Decide which files we are going to use and what styles we're going to implement for Homework 4
 ### Roadblocks
+
 ## Date 10-23-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
+* Updates on tasks
+* Ask what we need help with
 ### Tasks
+* Enhance the log in and sign up screen
+* improve the UI in the Expenses page
 ### Roadblocks
+* still trying to find a way to add in multiple trips
 ## Date 10-29-24
 Attendees: Jamal Norman, Aaron Morrison, Dylan Lewis, Tawheed Mokammel, John Paul Arriola
 ### Agenda
